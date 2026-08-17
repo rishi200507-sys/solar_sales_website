@@ -1,0 +1,216 @@
+/* ================= HERO SECTION ================= */
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px 80px;
+  text-align: center;
+
+  background:
+    linear-gradient(rgba(240, 253, 244, 0.9), rgba(255, 255, 255, 0.95)),
+    radial-gradient(circle at top right, #bbf7d0, transparent 40%);
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative background */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: #dcfce7;
+  border-radius: 50%;
+  top: -150px;
+  right: -100px;
+  opacity: 0.6;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: #fef3c7;
+  border-radius: 50%;
+  bottom: -120px;
+  left: -80px;
+  opacity: 0.6;
+}
+
+/* ================= HERO CONTENT ================= */
+
+.hero-content {
+  max-width: 900px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Tag */
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 18px;
+  margin-bottom: 22px;
+
+  background: #dcfce7;
+  color: #15803d;
+
+  border: 1px solid #bbf7d0;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ================= HEADING ================= */
+
+.hero h1 {
+  margin: 0;
+  color: #14532d;
+
+  font-size: 64px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+  color: #16a34a;
+}
+
+/* ================= DESCRIPTION ================= */
+
+.hero p {
+  max-width: 680px;
+  margin: 25px auto 35px;
+
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-btn,
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 170px;
+  padding: 15px 25px;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+
+.hero-btn {
+  background: #16a34a;
+  color: #ffffff;
+
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+}
+
+.hero-btn:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 25px rgba(22, 163, 74, 0.3);
+}
+
+/* Secondary Button */
+
+.secondary-btn {
+  background: #ffffff;
+  color: #15803d;
+
+  border: 2px solid #16a34a;
+}
+
+.secondary-btn:hover {
+  background: #16a34a;
+  color: #ffffff;
+
+  transform: translateY(-3px);
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 80vh;
+    padding: 80px 20px 60px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+
+  .hero-tag {
+    font-size: 12px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 75vh;
+    padding: 70px 15px 50px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+  }
+
+  .hero p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 18px auto 28px;
+  }
+
+  .hero-tag {
+    padding: 7px 13px;
+    font-size: 11px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-btn,
+  .secondary-btn {
+    width: 100%;
+    max-width: 280px;
+    padding: 13px 20px;
+  }
+}

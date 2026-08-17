@@ -1,0 +1,139 @@
+/* ================= CONTACT SECTION ================= */
+
+.contact-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f0fff4, #ffffff);
+  text-align: center;
+}
+
+.contact-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section-tag {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 7px 16px;
+  border-radius: 30px;
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.contact-content h2 {
+  margin: 10px 0 18px;
+  color: #14532d;
+  font-size: 46px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.contact-content p {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ================= BUTTONS ================= */
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.contact-btn,
+.contact-outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  padding: 14px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Call Button */
+
+.contact-btn {
+  background: #16a34a;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+}
+
+.contact-btn:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(22, 163, 74, 0.3);
+}
+
+/* Email Button */
+
+.contact-outline-btn {
+  border: 2px solid #16a34a;
+  color: #15803d;
+  background: transparent;
+}
+
+.contact-outline-btn:hover {
+  background: #16a34a;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 75px 20px;
+  }
+
+  .contact-content h2 {
+    font-size: 34px;
+  }
+
+  .contact-content p {
+    font-size: 16px;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contact-btn,
+  .contact-outline-btn {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 60px 15px;
+  }
+
+  .contact-content h2 {
+    font-size: 28px;
+  }
+
+  .contact-content p {
+    font-size: 15px;
+  }
+
+  .section-tag {
+    font-size: 11px;
+  }
+}
