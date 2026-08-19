@@ -33,8 +33,10 @@ function Product() {
     },
     {
       name: "Solar Battery",
-      image:
-        "https://www.chdbattery.com/upload/202312/48v200ah-power-wall-lithium-battery.jpg",
+
+      // FIXED LOCAL IMAGE PATH
+      image: "/picture/installing-solar-panels.jpg",
+
       price: "₹85,000",
       capacity: "48V 200Ah",
       description:
@@ -113,7 +115,14 @@ function Product() {
           {products.map((product, index) => (
             <div className="product-box" key={index}>
               <div className="product-box-image">
-                <img src={product.image} alt={product.name} />
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  onError={(e) => {
+                    e.currentTarget.src =
+                      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80";
+                  }}
+                />
               </div>
 
               <div className="product-box-content">

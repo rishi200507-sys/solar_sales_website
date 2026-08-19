@@ -1,0 +1,211 @@
+/* ================= PRODUCT SECTION ================= */
+
+.products-section {
+  width: 100%;
+  padding: 80px 6%;
+  box-sizing: border-box;
+  background: #f8fafc;
+}
+
+.products-section .section-header {
+  max-width: 750px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.products-section .section-header h2 {
+  margin: 12px 0;
+  font-size: 40px;
+}
+
+.products-section .section-header p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* ================= PRODUCT GRID ================= */
+
+.products-section .cards-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+
+  /* LAPTOP / DESKTOP = 3 CARDS */
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 30px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.products-section .product-card {
+  width: 100%;
+  min-width: 0;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+  overflow: hidden;
+
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.products-section .product-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.13);
+}
+
+/* ================= IMAGE BOX ================= */
+
+.products-section .product-image {
+  width: 100%;
+  height: 240px;
+
+  overflow: hidden;
+
+  margin: 0;
+  padding: 0;
+
+  background: #f1f5f9;
+}
+
+/* ================= IMAGE ================= */
+
+.products-section .product-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  margin: 0;
+  padding: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.4s ease;
+}
+
+/* IMAGE HOVER */
+
+.products-section .product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+/* ================= PRODUCT CONTENT ================= */
+
+.products-section .product-content {
+  padding: 24px;
+}
+
+.products-section .product-content h3 {
+  margin: 0 0 12px;
+
+  font-size: 22px;
+  color: #172033;
+}
+
+.products-section .product-content p {
+  margin: 0 0 20px;
+
+  color: #64748b;
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.products-section .product-content a {
+  color: #f59e0b;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.products-section .product-content a:hover {
+  transform: translateX(5px);
+}
+
+/* =================================================
+   TABLET
+   769px - 992px
+   2 CARDS IN ONE ROW
+================================================= */
+
+@media (max-width: 992px) {
+  .products-section {
+    padding: 70px 5%;
+  }
+
+  .products-section .cards-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+  }
+
+  .products-section .product-image {
+    height: 230px;
+  }
+}
+
+/* =================================================
+   MOBILE
+   0px - 768px
+   1 CARD IN ONE ROW
+================================================= */
+
+@media (max-width: 768px) {
+  .products-section {
+    padding: 60px 20px;
+  }
+
+  .products-section .section-header h2 {
+    font-size: 30px;
+  }
+
+  .products-section .cards-container {
+    /* PHONE = 1 CARD */
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+  }
+
+  .products-section .product-image {
+    height: 240px;
+  }
+}
+
+/* =================================================
+   SMALL PHONE
+   0px - 480px
+================================================= */
+
+@media (max-width: 480px) {
+  .products-section {
+    padding: 50px 15px;
+  }
+
+  .products-section .section-header h2 {
+    font-size: 26px;
+  }
+
+  .products-section .product-image {
+    height: 220px;
+  }
+
+  .products-section .product-content {
+    padding: 20px;
+  }
+}
